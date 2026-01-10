@@ -7,7 +7,7 @@
 
 A premium, interactive 3D algorithm visualization platform built with React, Three.js, and Framer Motion. Explore over 50+ algorithms with state-of-the-art animations and a sleek, categorized interface.
 
-![Algorithm Visualizer Preview](https://github.com/prakritea/Algorithm-Visualizer/raw/main/public/preview.png) *(Note: Add a real preview image to public/preview.png for better visibility)*
+![Algorithm Visualizer Preview](https://github.com/prakritea/Algorithm-Visualizer/raw/main/public/preview.png)
 
 ## ✨ Features
 
